@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="4e2dc004-06aa-4d00-bf7d-ceb8adac63dd" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/README" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/cwallet.sso" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/ewallet.p12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/ewallet.pem" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/keystore.jks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/ojdbc.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/sqlnet.ora" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/tnsnames.ora" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Base/src/Wallet/truststore.jks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/.idea/libraries/lib.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/CRUD.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CRUD/src/CRUD.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/java/com/example/calculadoracompose/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/java/com/example/calculadoracompose/ui/Componentes/BotonCalcu.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/java/com/example/calculadoracompose/ui/Componentes/TextoEditable.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/java/com/example/calculadoracompose/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/java/com/example/calculadoracompose/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/java/com/example/calculadoracompose/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Calculadora_compose/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Campus/src/Appication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Campus/src/CampusMap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Central/src/main/java/org/example/central/CampusMap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Central/src/main/java/org/example/central/Dorm.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Central/src/main/java/org/example/central/StudyGroup.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Programacion/IA/src/Inteligencias.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Serie Fib/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Serie Fib/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Serie Fib/bin/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Serie Fib/src/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Serie Fib/src/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/bin/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/bin/Nodo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/bin/SinglyLinkedList.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/src/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/src/Nodo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Singly_LinkedList/src/SinglyLinkedList.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA Ejercicio 2/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA Ejercicio 2/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA Ejercicio 2/src/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA Ejercicio 2/src/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA_Stack/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA_Stack/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA_Stack/src/Accions.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA_Stack/src/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TDA_Stack/src/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/Componentes/Boton.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/Componentes/MostrarImagen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/Componentes/TextoEditable.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/Componentes/Titulo.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/java/com/example/uii_t1_saludos_compose/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/res/drawable/doge.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/res/drawable/ola.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UII_T1 Saludos_Compose/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/androidTest/java/com/example/holaandroid/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/java/com/example/holaandroid/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/java/com/example/holaandroid/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/java/com/example/holaandroid/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/java/com/example/holaandroid/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/src/test/java/com/example/holaandroid/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradle/libs.versions.toml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../settings.gradle.kts" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="35KxMcjGyJkSHPOG109pHPSxdbn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4e2dc004-06aa-4d00-bf7d-ceb8adac63dd" name="Changes" comment="" />
+      <created>1762872519703</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762872519703</updated>
+      <workItem from="1762872521766" duration="4000" />
+    </task>
+    <servers />
+  </component>
+</project>
